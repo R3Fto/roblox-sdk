@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1 - 2026-12-04
+
+- The guide link in the README and the package homepage now open the Roblox guide at https://r3f.to/en/docs/roblox.
+- No code changes.
+
 ## 0.4.0 - 2026-11-17
 
 - `R3FTO.openKeyPanel(player)` opens the optional R3FTO Key panel for one player. The player types a creator's R3FTO

@@ -1,11 +1,11 @@
-# R3FTO Roblox SDK (server, Luau) · 0.4.0
+# R3FTO Roblox SDK (server, Luau) · 0.4.1
 
 A server-only Luau package. Only its optional key panel reaches a player's device, and only when your server opens it
 for that player. It reports **developer-product receipts** and **R3FTO creator-link references** from a Roblox game
 server to R3FTO. It observes evidence. It never grants a product, never decides a purchase and never computes a creator
 share or an earning.
 
-Full guide: <https://r3f.to/docs/roblox>. License: MIT (see `LICENSE`).
+Full guide: <https://r3f.to/en/docs/roblox>. License: MIT (see `LICENSE`).
 
 ## Install
 
@@ -23,7 +23,7 @@ and only when your server calls `R3FTO.openKeyPanel` for that player.
 ```toml
 # wally.toml
 [server-dependencies]
-R3FTO = "mrcha0s/r3fto-roblox-sdk@0.4.0"
+R3FTO = "mrcha0s/r3fto-roblox-sdk@0.4.1"
 ```
 
 Run `wally install`, map `ServerPackages` into ServerScriptService in your Rojo project, then use this line in place of
@@ -37,7 +37,7 @@ local R3FTO = require(game:GetService("ServerScriptService").ServerPackages.R3FT
 
 ```bash
 git submodule add https://github.com/R3Fto/roblox-sdk.git vendor/r3fto-roblox-sdk
-git -C vendor/r3fto-roblox-sdk checkout v0.4.0
+git -C vendor/r3fto-roblox-sdk checkout v0.4.1
 ```
 
 ```json
@@ -211,7 +211,7 @@ Roblox ids and Robux amounts are decimal strings. Times are ISO 8601 UTC with mi
 
 ```json
 POST /v1/roblox-sdk/receipts
-{ "environment": "test", "universe_id": "123", "place_id": "456", "server_job_id": "…", "sdk_version": "0.4.0",
+{ "environment": "test", "universe_id": "123", "place_id": "456", "server_job_id": "…", "sdk_version": "0.4.1",
   "simulated": false,
   "receipt": { "purchase_id": "…", "player_id": "1", "product_id": "2", "currency_spent": "200",
                "currency_type": "Robux", "place_id_where_purchased": "456", "purchase_channel": null },
